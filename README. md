@@ -1,0 +1,21 @@
+# MERN Stack Application Deployment
+
+## Description
+This project demonstrates deployment of a full-stack MERN application.
+
+## Features
+- Backend API
+- React Frontend
+- Cloud Deployment
+
+## Technologies Used
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+
+## Backend Run
+node server.js
+
+## Frontend Run
+npm start
